@@ -1,0 +1,8 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "A Academia - O Caminho do Fogo",
+  "description": ""
+}
